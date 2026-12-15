@@ -1,0 +1,49 @@
+:root{--deep:#07150f;--deep2:#0d2a1d;--green:#15803d;--amber:#f5b301;--ink:#10201a;--muted:#4b5b54;--line:#dfe8e2;--bg:#f6faf7;--card:#fff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:17px}
+a{color:var(--green)}a:hover{color:#0f5f2d}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--deep);position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff14}
+.bar{display:flex;align-items:center;gap:20px;height:64px}
+.bar img{height:30px;width:auto;display:block}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{color:#d8e8de;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px;white-space:nowrap}
+nav a:hover,nav a[aria-current]{background:#ffffff14;color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#1b1400;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:12px;white-space:nowrap}
+.btn:hover{background:#ffc21a;color:#1b1400}
+.bar .btn{padding:9px 16px;font-size:15px}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,#1f5a3c 0,transparent 60%),var(--deep);color:#eaf4ee;padding:64px 0 72px}
+.hero .w{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.pill{display:inline-block;background:#ffffff12;border:1px solid #ffffff22;color:#bfe6cc;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.12;margin:16px 0;letter-spacing:-.02em;color:#fff}
+.lead{font-size:18px;color:#c9ddd1;max-width:58ch;margin:0 0 26px}
+.card{background:#0e2a1e;border:1px solid #ffffff1f;border-radius:18px;padding:24px}
+.card small{display:block;color:#9fc7ae;font-weight:700;letter-spacing:.08em;font-size:12px;text-transform:uppercase}
+.card b{display:block;color:#fff;font-size:22px;margin:6px 0 16px;word-break:break-all}
+.card .row{display:flex;justify-content:space-between;border-top:1px solid #ffffff14;padding:10px 0;font-size:15px;color:#c9ddd1}
+.card .row span:last-child{color:#fff;font-weight:700}
+.card .btn{width:100%;justify-content:center;margin-top:14px}
+main{padding:56px 0 24px}
+.doc{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:start}
+article h2{font-size:26px;line-height:1.25;margin:40px 0 12px;letter-spacing:-.01em}
+article h2:first-child{margin-top:0}
+article li{margin:6px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:16px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}th{background:#eef5f0}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;padding:12px 0}
+aside{position:sticky;top:88px;display:grid;gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.box h3{margin:0 0 10px;font-size:16px}
+.box ul{list-style:none;margin:0;padding:0}.box li{border-top:1px solid var(--line)}.box li:first-child{border:0}
+.box li a{display:block;padding:9px 0;text-decoration:none;font-weight:600;color:var(--ink)}
+.box li a span{display:block;font-weight:500;color:var(--muted);font-size:14px}
+.upd{color:var(--muted);font-size:14px}
+footer{background:var(--deep);color:#a9c4b4;margin-top:56px;padding:40px 0;font-size:15px}
+footer .w{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+footer a{color:#e3efe7;text-decoration:none}footer a:hover{text-decoration:underline}
+footer ul{list-style:none;padding:0;margin:8px 0 0}footer li{margin:6px 0}
+footer h4{color:#fff;margin:0;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.age{display:inline-block;border:2px solid #a9c4b4;border-radius:999px;font-weight:800;padding:2px 8px;margin-right:8px;color:#fff}
+@media(max-width:860px){.hero .w,.doc,footer .w{grid-template-columns:1fr}aside{position:static}.bar .btn{display:none}.bar{flex-wrap:wrap;height:auto;padding-top:12px;padding-bottom:6px;gap:6px}nav{margin:0 -12px;width:calc(100% + 24px)}}
+@media(max-width:480px){.hero{padding:40px 0 48px}body{font-size:16px}}

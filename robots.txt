@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inagaming-giris.github.io/sitemap.xml
